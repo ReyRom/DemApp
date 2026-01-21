@@ -1,0 +1,41 @@
+﻿<Page x:Class="DemApp.Pages.EditProductPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:DemApp.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="EditProductPage">
+
+    <ScrollViewer>
+        <StackPanel Margin="20" Width="400">
+
+            <Image x:Name="ProductImage"
+                   Height="200"
+                   Stretch="Uniform"/>
+
+            <Button Content="Выбрать изображение"
+                    Click="SelectImage_Click"/>
+
+            <TextBox x:Name="NameBox"/>
+            <ComboBox x:Name="CategoryBox"/>
+            <TextBox x:Name="DescriptionBox"/>
+
+            <ComboBox x:Name="ManufacturerBox"/>
+            <ComboBox x:Name="SupplierBox"/>
+
+            <TextBox x:Name="PriceBox"/>
+            <TextBox x:Name="UnitBox"/>
+            <TextBox x:Name="QuantityBox"/>
+            <TextBox x:Name="DiscountBox"/>
+
+            <StackPanel Orientation="Horizontal" Margin="0,10">
+                <Button Content="Сохранить" Click="Save_Click"/>
+                <Button Content="Удалить" Click="Delete_Click" Margin="10,0"/>
+                <Button Content="Назад" Click="Back_Click"/>
+            </StackPanel>
+
+        </StackPanel>
+    </ScrollViewer>
+</Page>
